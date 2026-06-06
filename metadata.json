@@ -1,0 +1,6 @@
+{
+  "name": "Notification Filter",
+  "description": "Premium landing page and documentation portal for the Android Notification Filter app, featuring interactive simulators, step-by-step guides, testimonials, and dynamic download controllers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
