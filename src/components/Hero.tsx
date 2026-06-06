@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Download, ShieldCheck, Flame, Cpu, ArrowRight, CheckCircle, Smartphone } from "lucide-react";
 import { motion } from "motion/react";
+import { APK_DOWNLOAD_URL } from "../config";
 
 export function Hero() {
   const [downloadCount, setDownloadCount] = useState(1280);
@@ -10,7 +11,7 @@ export function Hero() {
     setDownloadCount(prev => prev + 1);
     setHasDownloaded(true);
     // Open in a new tab for Google Drive APK download link
-    window.open("https://drive.google.com/drive/folders/placeholder-apk-notify-filter-link", "_blank", "noopener,noreferrer");
+    window.open(APK_DOWNLOAD_URL, "_blank", "noopener,noreferrer");
   };
 
   return (

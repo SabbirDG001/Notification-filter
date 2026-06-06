@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { Menu, X, ShieldCheck, Download, Settings, ChevronUp } from "lucide-react";
 import { Hero } from "./components/Hero";
+import { APK_DOWNLOAD_URL } from "./config";
 import { Features } from "./components/Features";
 import { Simulator } from "./components/Simulator";
 import { Instructions } from "./components/Instructions";
@@ -27,7 +28,7 @@ export default function App() {
   }, []);
 
   const triggerGoogleDriveDownload = () => {
-    window.open("https://drive.google.com/drive/folders/placeholder-apk-notify-filter-link", "_blank", "noopener,noreferrer");
+    window.open(APK_DOWNLOAD_URL, "_blank", "noopener,noreferrer");
   };
 
   const navLinks = [
